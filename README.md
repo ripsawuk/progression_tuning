@@ -131,6 +131,7 @@ on what the build holds, or skip with a `SKIP` line.
     RELEASE-NOTES-rc1.3.md       what changed in rc1.3
     RELEASE-NOTES-rc1.4.md       what changed in rc1.4
     RELEASE-NOTES-rc1.5.md       what changed in rc1.5
+    RELEASE-NOTES-rc1.6.md       what changed in rc1.6 (mod v1.6, hook build 44)
 
 Two things are deliberately **not** in this repository: any copy of a game file or a table derived from one, and
 any client binary other than the release's own DLL. The one exception is `data\challenges.tsv` - the weapon level
