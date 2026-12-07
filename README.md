@@ -1,6 +1,6 @@
 # Progression Tuning for Kronos client
 
-Weapon levelling for Call of Duty: Black Ops 7 Zombies, on the Kronos client. The weapon XP the game
+Progression tuning mod for Call of Duty: Black Ops 7 Zombies on the Kronos client. The weapon XP the game
 pays is the client's own: the hook takes the client's per-kill award and lets the client run it, so the total in
 the profile - and the weapon level the game derives from it - is the game's own number, not a second progression
 system bolted alongside. The mod half draws what the client already published: the level-up banner at the client's
